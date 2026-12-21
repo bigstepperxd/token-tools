@@ -1,0 +1,6 @@
+token-tools report — 2026-12-21T17:50:20.285507Z
+----------------------------------------
+XPL      — Example presale token
+BONK     — Community memecoin example
+----------------------------------------
+count: 2
